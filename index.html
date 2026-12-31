@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ida Cardiff — Restaurant & Bar</title><meta name="description" content="A restaurant named after our daughter, our favourite little silly goose, Ida. 55 Wellfield Road, Cardiff.">
+<meta property="og:title" content="Ida Cardiff — Restaurant & Bar"><meta property="og:description" content="A restaurant named after our daughter, our favourite little silly goose, Ida. 55 Wellfield Road, Cardiff.">
+<meta property="og:type" content="website"><meta property="og:image" content="assets/ida-room.jpg">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="assets/ida-room.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#171412;--panel:#201b17;--ink:#f3ead9;--line:#3a322a;--accent:#c9a45c;--accent2:#d8b978;--onaccent:#1c160d;--heropos:center}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+h1,h2,h3,.serif{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.08}
+a{color:inherit}img{display:block;max-width:100%}
+.bar{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 20px;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .name{font-family:Fraunces,Georgia,serif;font-size:1.15rem;letter-spacing:.02em}
+.btn{display:inline-block;background:var(--accent);color:var(--onaccent);text-decoration:none;font-weight:600;padding:13px 26px;border-radius:999px;font-size:.95rem;transition:transform .2s,opacity .2s}
+.btn:hover{transform:translateY(-2px)} .btn.ghost{background:transparent;color:var(--heroink,#fff);border:1.5px solid currentColor}
+.bar .btn{padding:10px 22px}
+.announce{text-align:center;padding:10px 16px;background:var(--accent);color:var(--onaccent);font-weight:600;font-size:.9rem;letter-spacing:.04em}
+.hero{position:relative;min-height:92svh;display:flex;align-items:flex-end;color:var(--heroink,#fff);overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--heropos,center)}
+.hero::after{content:"";position:absolute;inset:0;background:var(--overlay,linear-gradient(180deg,rgba(0,0,0,.18),rgba(0,0,0,.08) 40%,rgba(0,0,0,.72)))}
+.hero .inner{position:relative;z-index:2;padding:40px 22px 54px;max-width:1100px;margin:0 auto;width:100%}
+.eyebrow{text-transform:uppercase;letter-spacing:.28em;font-size:.72rem;font-weight:600;opacity:.92}
+.hero h1{font-size:clamp(2.9rem,11vw,6.2rem);margin:12px 0 14px}
+.hero p{font-size:clamp(1rem,2.6vw,1.25rem);max-width:620px;opacity:.95}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+section{padding:72px 22px}.wrap{max-width:1100px;margin:0 auto}
+h2{font-size:clamp(2rem,6vw,3.2rem);margin-bottom:18px}
+.kicker{text-transform:uppercase;letter-spacing:.28em;font-size:.72rem;font-weight:600;color:var(--accent2,var(--accent));margin-bottom:12px}
+.about{display:grid;gap:28px}.about img{border-radius:18px;width:100%;height:100%;min-height:300px;object-fit:cover}
+.about p{font-size:1.08rem;max-width:560px}.about p+p{margin-top:14px}
+.menu{background:var(--panel)} .cat{margin-top:38px}.cat h3{font-size:1.5rem;margin-bottom:8px;color:var(--accent2,var(--accent))}
+.row{display:flex;justify-content:space-between;gap:18px;padding:13px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.row .item{font-weight:600}.row .desc{display:block;font-weight:400;opacity:.72;font-size:.92rem}
+.price{font-family:Fraunces,Georgia,serif;font-size:1.1rem;white-space:nowrap;color:var(--accent2,var(--accent))}
+.note{margin-top:22px;opacity:.75;font-size:.92rem}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.gallery img{width:100%;height:210px;object-fit:cover;border-radius:14px}
+.strip{background:var(--accent);color:var(--onaccent);text-align:center;padding:44px 22px}
+.strip .big{font-family:Fraunces,Georgia,serif;font-size:clamp(1.7rem,5vw,2.6rem)}
+.hours{display:grid;gap:28px}.day{display:flex;justify-content:space-between;padding:11px 14px;border-bottom:1px solid var(--line);border-radius:10px}
+.day.today{background:var(--accent);color:var(--onaccent);font-weight:700}
+.addr{font-size:1.15rem}.maplink{display:inline-block;margin-top:14px;font-weight:600;color:var(--accent2,var(--accent))}
+.contact{background:var(--panel)} .taps{display:grid;gap:12px;margin-top:10px}
+.tap{display:flex;justify-content:space-between;align-items:center;gap:14px;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:20px;text-decoration:none;font-weight:600;font-size:1.02rem}
+.tap span{opacity:.65;font-weight:400;font-size:.9rem;text-align:right;word-break:break-all}
+footer{padding:44px 22px;text-align:center;border-top:1px solid var(--line)}
+footer .serif{font-size:1.6rem;margin-bottom:8px} footer p{opacity:.75;font-size:.92rem}
+.goose{width:74px;margin:0 auto 10px}
+@media(min-width:760px){.about{grid-template-columns:1fr 1fr;align-items:center}.gallery{grid-template-columns:repeat(3,1fr)}.gallery img{height:280px}.hours{grid-template-columns:1fr 1fr}.taps{grid-template-columns:repeat(3,1fr)}.tap{flex-direction:column;align-items:flex-start}.tap span{text-align:left}}
+</style></head><body>
+
+<header class="bar"><div class="name">Ida Cardiff</div><a class="btn" href="https://www.sevenrooms.com/reservations/idacardiff">Book a Table</a></header>
+<div class="hero"><img class="bg" src="assets/ida-room.jpg" alt="The dining room at Ida Cardiff">
+<div class="inner"><div class="eyebrow">Restaurant & Bar · Roath, Cardiff</div><h1>Ida Cardiff</h1><p>A restaurant named after our daughter, our favourite little silly goose, Ida. Inspired by family, great food, wine &amp; a little bit of silliness.</p>
+<div class="cta"><a class="btn" href="https://www.sevenrooms.com/reservations/idacardiff">Book a Table</a><a class="btn ghost" href="#menu">View Menu</a></div></div></div>
+<section><div class="wrap about"><div><div class="kicker">Our story</div><h2>Family, food, wine — and a little silliness</h2><p>Ida is our family restaurant on Wellfield Road in Roath, named after our daughter — our favourite little silly goose. Chef-owner Tom Munton cooks a menu built around whole-animal, nose-to-tail butchery, changing with what the kitchen has in.</p><p>Expect exceptional food, incredible wine, cocktails from the bar, and a genuinely warm welcome every time you come to see us.</p></div>
+<img src="assets/ida-room.jpg" alt="Brick walls, wine cabinet and banquette seating at Ida" loading="lazy"></div></section>
+<section class="menu" id="menu"><div class="wrap"><div class="kicker">Menu</div><h2>Eat &amp; drink</h2><div class="cat"><h3>Snacks</h3><div class="row"><div><span class="item">Olives</span><span class="desc">gordal, fresh pressed olive oil</span></div><div class="price">£ —</div></div><div class="row"><div><span class="item">Oysters</span><span class="desc">cucumber, lovage, herbs</span></div><div class="price">£ —</div></div><div class="row"><div><span class="item">Croustade of Duck Parfait</span><span class="desc">port, pear, onion</span></div><div class="price">£ —</div></div><div class="row"><div><span class="item">Breads</span><span class="desc">house lard, pickles</span></div><div class="price">£ —</div></div><div class="row"><div><span class="item">Jerusalem Artichoke Tart</span><span class="desc">celery salt, mustard</span></div><div class="price">£ —</div></div></div><div class="cat"><h3>Starters</h3><div class="row"><div><span class="item">Lamb Shish</span><span class="desc">mint, lime chutney, red onion salad</span></div><div class="price">£ —</div></div><div class="row"><div><span class="item">Cured Trout</span><span class="desc">cranberry, fir, horseradish</span></div><div class="price">£ —</div></div><div class="row"><div><span class="item">Pork Dumpling</span><span class="desc">onions, bacon, parsley</span></div><div class="price">£ —</div></div><div class="row"><div><span class="item">Choux Bun</span><span class="desc">beetroot, goats curd, leaf pesto</span></div><div class="price">£ —</div></div><div class="row"><div><span class="item">Heritage Carrot en Croute</span><span class="desc">leek, chervil</span></div><div class="price">£ —</div></div><div class="row"><div><span class="item">British Game Terrine</span><span class="desc">pear, toast, salad</span></div><div class="price">£ —</div></div></div><div class="cat"><h3>Main Courses</h3><div class="row"><div><span class="item">Lamb</span><span class="desc">leg, rack, belly, neck, turnip, boulangère potato</span></div><div class="price">£ —</div></div><div class="row"><div><span class="item">Beef</span><span class="desc">ribeye, shortrib, burnt onion, bone marrow, fondant</span></div><div class="price">£ —</div></div><div class="row"><div><span class="item">Pig</span><span class="desc">belly, cheek, trotter sauce, butternut, mustard leaf</span></div><div class="price">£ —</div></div><div class="row"><div><span class="item">Chicken</span><span class="desc">supreme, leg mousse, thigh, mushroom, white wine</span></div><div class="price">£ —</div></div><div class="row"><div><span class="item">Trout</span><span class="desc">poached, beurre blanc, oyster leaf, caviar</span></div><div class="price">£ —</div></div><div class="row"><div><span class="item">Brill</span><span class="desc">cockles, samphire, potato, caper, shrimp, lemon</span></div><div class="price">£ —</div></div><div class="row"><div><span class="item">Duck</span><span class="desc">breast, samosa, spiced orange, beetroot, peppercorn</span></div><div class="price">£ —</div></div><div class="row"><div><span class="item">Rabbit</span><span class="desc">loin, leg tortellini, sage sauce, baked onion, endive</span></div><div class="price">£ —</div></div><div class="row"><div><span class="item">Rosemary Gnocchi</span><span class="desc">winter squash, mustard, lovage</span></div><div class="price">£ —</div></div><div class="row"><div><span class="item">Shallot Tarte Tatin</span><span class="desc">elderberry vinaigrette, pickles</span></div><div class="price">£ —</div></div></div><div class="cat"><h3>Sides</h3><div class="row"><div><span class="item">Fries</span><span class="desc">salt, vinegar</span></div><div class="price">£ —</div></div><div class="row"><div><span class="item">Green Salad</span><span class="desc">house vinaigrette</span></div><div class="price">£ —</div></div><div class="row"><div><span class="item">Root Vegetables</span><span class="desc">carrots, celeriac, turnip, beetroot</span></div><div class="price">£ —</div></div></div>
+<p class="note">Menu changes with the kitchen — a discretionary 10% service charge is added to your bill. Allergies or dietary restrictions? Tell a member of staff.</p></div></section>
+
+<section><div class="wrap"><div class="kicker">Gallery</div><h2>Inside Ida</h2><div class="gallery"><img src="assets/ida-room.jpg" alt="Ida dining room" loading="lazy" style="object-position:left"><img src="assets/ida-room.jpg" alt="Wine cabinet at Ida" loading="lazy" style="object-position:center"><img src="assets/ida-room.jpg" alt="Banquette seating at Ida" loading="lazy" style="object-position:right"><img src="assets/ida-room.jpg" alt="Brick wall and artwork at Ida" loading="lazy" style="object-position:20% 30%"><img src="assets/ida-room.jpg" alt="Tables set for service at Ida" loading="lazy" style="object-position:70% 80%"><img src="assets/ida-goose.png" alt="Ida the goose" loading="lazy" style="object-position:center"></div></div></section>
+<section><div class="wrap hours"><div><div class="kicker">Hours</div><h2>Opening hours</h2><div class="day" data-day="0"><span>Monday</span><span>12:00 – 22:00</span></div><div class="day" data-day="1"><span>Tuesday</span><span>Closed</span></div><div class="day" data-day="2"><span>Wednesday</span><span>12:00 – 22:00</span></div><div class="day" data-day="3"><span>Thursday</span><span>12:00 – 22:00</span></div><div class="day" data-day="4"><span>Friday</span><span>12:00 – 23:00</span></div><div class="day" data-day="5"><span>Saturday</span><span>12:00 – 23:00</span></div><div class="day" data-day="6"><span>Sunday</span><span>12:00 – 19:00</span></div></div>
+<div><div class="kicker">Find us</div><h2>Location</h2><p class="addr">55 Wellfield Road<br>Cardiff CF24 3PA</p>
+<a class="maplink" href="https://www.google.com/maps/search/?api=1&query=Ida+Cardiff+55+Wellfield+Road+Cardiff+CF24+3PA">Open in Google Maps →</a></div></div></section>
+<section class="contact"><div class="wrap"><div class="kicker">Contact</div><h2>Book, call or write</h2><div class="taps"><a class="tap" href="tel:+447501623892">Call us<span>07501 623892</span></a><a class="tap" href="mailto:bookings@idacardiff.com">Email<span>bookings@idacardiff.com</span></a><a class="tap" href="https://www.instagram.com/idarestaurantcardiff/">Instagram<span>@idarestaurantcardiff</span></a></div></div></section>
+<footer><img class="goose" src="assets/ida-goose.png" alt="Ida the goose"><div class="serif">Ida Cardiff</div><p>55 Wellfield Road, Cardiff CF24 3PA</p>
+<p><a href="https://www.instagram.com/idarestaurantcardiff/">@idarestaurantcardiff</a></p></footer>
+<script>const d=(new Date().getDay()+6)%7;document.querySelectorAll('.day').forEach(e=>{if(+e.dataset.day===d)e.classList.add('today')})</script>
+</body></html>
